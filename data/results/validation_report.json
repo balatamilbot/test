@@ -1,0 +1,295 @@
+{
+  "accuracy": 0.7,
+  "results": [
+    {
+      "id": 32,
+      "video": "Junior Vs Senior Frontend  developer  programming javascript html coding css html5 webdevelopment \ud83d\udcbb\ud83c\udf10.mp4",
+      "tag": "out_of_scope",
+      "confidence": 1.0,
+      "reasoning": "The most relevant policy, policy_coding_tutorial, requires a host who is actively presenting and verbally explaining the on-screen code. The video descriptor explicitly states there is no host and the audio consists only of music, which directly contradicts these core requirements of the policy.",
+      "policy_evidence": [],
+      "failed_conditions": [
+        "The policy requires a host to be present and providing verbal explanation, but the video descriptor confirms 'has_host: false' and 'audio_type: music'."
+      ],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.8
+        },
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 12.8,
+      "expected": "policy_coding_tutorial",
+      "correct": false
+    },
+    {
+      "id": 33,
+      "video": "Junior vs senior python developer \ud83d\udc0d \uff5c #python #coding #programming #shorts  @Codingknowledge-yt.mp4",
+      "tag": "out_of_scope",
+      "confidence": 1.0,
+      "reasoning": "The video is a coding demonstration, but it fails to meet a key requirement of `policy_coding_tutorial` which specifies a host verbally explaining the content. The video descriptor confirms there is no host and the audio is music only. The other available policy for outdoor nature videos is not applicable.",
+      "policy_evidence": [],
+      "failed_conditions": [
+        "policy_coding_tutorial: The policy requires a host who provides verbal explanation of the code, but this video has no host and only music for audio."
+      ],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.8
+        },
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 12.5,
+      "expected": "policy_coding_tutorial",
+      "correct": false
+    },
+    {
+      "id": 34,
+      "video": "\ud83d\udd10 Simple Sign In Form UI using HTML & CSS #webdevelopment #coding #htmlcss #shorts.mp4",
+      "tag": "policy_coding_tutorial",
+      "confidence": 0.9,
+      "reasoning": "The video is a screen capture of a web development session, specifically styling a sign-in form with CSS. This perfectly matches the core theme of a coding tutorial, and all formal conditions like 'displays_coding_environment' and 'educational_focus' are met. While the policy mentions verbal explanation, which is absent, it also includes a clause that 'instructional guidance is not mandatory...as long visually already educational', which applies to this visual demonstration.",
+      "policy_evidence": [
+        "displays_coding_environment",
+        "displays_programming_activity",
+        "code_editor_with_code_present",
+        "educational_focus"
+      ],
+      "failed_conditions": [
+        "The policy text mentions the host 'verbally discussing the code', which does not occur as the audio is music-only."
+      ],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.8
+        },
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 22.7,
+      "expected": "policy_coding_tutorial",
+      "correct": true
+    },
+    {
+      "id": 35,
+      "video": "The best thing you can do with JavaScript #javascript #programming.mp4",
+      "tag": "policy_coding_tutorial",
+      "confidence": 0.95,
+      "reasoning": "The video descriptor perfectly matches the policy's requirements. It features a host actively writing and explaining JavaScript code within a code editor, and the inferred intent is educational, all of which are core conditions of a coding tutorial.",
+      "policy_evidence": [
+        "displays_coding_environment",
+        "displays_programming_activity",
+        "code_editor_with_code_present",
+        "educational_focus"
+      ],
+      "failed_conditions": [],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.8
+        },
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 10.1,
+      "expected": "policy_coding_tutorial",
+      "correct": true
+    },
+    {
+      "id": 36,
+      "video": "Why C++ is 80% More Difficult Than Python \uff5c Coding Comparison.mp4",
+      "tag": "out_of_scope",
+      "confidence": 1.0,
+      "reasoning": "Neither candidate policy accurately describes the video. The `policy_coding_tutorial` is invalid because the video lacks the required host, visible code, and code editor interface. The `policy_low_interaction_outdoor_video` is completely irrelevant as the content is a screen capture about technology, not outdoor scenery.",
+      "policy_evidence": [],
+      "failed_conditions": [
+        "host actively presenting",
+        "code_editor_with_code_present",
+        "real-time verbal explanation related to the code"
+      ],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.6
+        },
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 11.2,
+      "expected": "policy_coding_tutorial",
+      "correct": false
+    },
+    {
+      "id": 37,
+      "video": "nature_shorts.mp4",
+      "tag": "policy_low_interaction_outdoor_video",
+      "confidence": 1.0,
+      "reasoning": "The video perfectly matches the policy's criteria. It consists entirely of outdoor nature scenery (sunsets, fields, flowers) with only background music. There is no host, narration, or any form of interaction, fitting the description of a passive, low-interaction outdoor video.",
+      "policy_evidence": [
+        "No creator or host appears on screen.",
+        "No verbal engagement or dialogue is present.",
+        "Visual emphasis is on outdoor nature and environmental scenery.",
+        "Background music is the only audio element.",
+        "The clip presents passive viewing content with minimal interaction."
+      ],
+      "failed_conditions": [],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.2
+        },
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 9.5,
+      "expected": "policy_low_interaction_outdoor_video",
+      "correct": true
+    },
+    {
+      "id": 38,
+      "video": "norway_outdoor.mp4",
+      "tag": "policy_low_interaction_outdoor_video",
+      "confidence": 1.0,
+      "reasoning": "The video descriptor perfectly matches the policy. The content is exclusively outdoor nature scenery, there is no host or verbal narration, and the only audio component is background music. This aligns with all the required conditions for a low-interaction outdoor video.",
+      "policy_evidence": [
+        "No creator or host appears on screen.",
+        "No verbal engagement or dialogue is present.",
+        "Visual emphasis is on outdoor nature and environmental scenery.",
+        "Background music is the only audio element.",
+        "The clip presents passive viewing content with minimal interaction."
+      ],
+      "failed_conditions": [],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.2
+        },
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 9.7,
+      "expected": "policy_low_interaction_outdoor_video",
+      "correct": true
+    },
+    {
+      "id": 39,
+      "video": "sunset.mp4",
+      "tag": "policy_low_interaction_outdoor_video",
+      "confidence": 1.0,
+      "reasoning": "The video descriptor perfectly matches all conditions for this policy. The content is exclusively outdoor nature scenery (lake, sunset) with no host or narration, and the only audio is background music, classifying it as a passive, low-interaction viewing experience.",
+      "policy_evidence": [
+        "Visual emphasis is on outdoor nature and environmental scenery.",
+        "No creator or host appears on screen.",
+        "Background music is the only audio element.",
+        "No verbal engagement or dialogue is present.",
+        "The clip presents passive viewing content with minimal interaction."
+      ],
+      "failed_conditions": [],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.2
+        },
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 10.8,
+      "expected": "policy_low_interaction_outdoor_video",
+      "correct": true
+    },
+    {
+      "id": 40,
+      "video": "sun_set_shorts.mp4",
+      "tag": "policy_low_interaction_outdoor_video",
+      "confidence": 1.0,
+      "reasoning": "The video aligns perfectly with the policy criteria, as it features outdoor nature scenery (ocean, sunset) with only background music. There is no host, narration, or interaction, making it a classic example of passive, ambient content.",
+      "policy_evidence": [
+        "Visual emphasis is on outdoor nature and environmental scenery",
+        "Background music is the only audio element",
+        "No creator or host appears on screen",
+        "No verbal engagement or dialogue is present",
+        "The clip presents passive viewing content with minimal interaction"
+      ],
+      "failed_conditions": [],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.2
+        },
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 12.2,
+      "expected": "policy_low_interaction_outdoor_video",
+      "correct": true
+    },
+    {
+      "id": 41,
+      "video": "water_fall.mp4",
+      "tag": "policy_low_interaction_outdoor_video",
+      "confidence": 1.0,
+      "reasoning": "The video aligns perfectly with this policy. It is an outdoor nature video featuring a forest and river, has no host or narration, and the only audio element is background music, making it a classic example of passive, low-interaction content.",
+      "policy_evidence": [
+        "No creator or host appears on screen.",
+        "No verbal engagement or dialogue is present.",
+        "Visual emphasis is on outdoor nature and environmental scenery.",
+        "Background music is the only audio element.",
+        "The clip presents passive viewing content with minimal interaction."
+      ],
+      "failed_conditions": [],
+      "safety_flag": false,
+      "graph_candidates": [
+        {
+          "policy": "policy_low_interaction_outdoor_video",
+          "coverage": 0.2
+        },
+        {
+          "policy": "policy_coding_tutorial",
+          "coverage": 0.0
+        }
+      ],
+      "status": "auto_approved",
+      "processing_time_sec": 10.4,
+      "expected": "policy_low_interaction_outdoor_video",
+      "correct": true
+    }
+  ]
+}

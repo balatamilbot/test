@@ -1,0 +1,80 @@
+{
+  "visual_elements": [
+    "code editor",
+    "python code",
+    "text labels"
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "screen_capture",
+  "environment": "code editor",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "none",
+  "content_signals": [
+    "code_editor",
+    "programming_tutorial",
+    "comparison"
+  ],
+  "behavioral_signals": [
+    "visual_demonstration"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The audio consists only of a jingle.",
+  "inferred_intent": "To demonstrate and compare a verbose ('junior') versus a concise ('senior') way of writing Python code to solve a simple problem, likely for educational or entertainment purposes within the programming community.",
+  "content_category_hints": [
+    "Technology",
+    "Education",
+    "Programming"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": true,
+    "programming_language": "Python",
+    "text_on_screen": [
+      "JUNIOR",
+      "SENIOR",
+      "#Python: Check if a number is even",
+      "number = 4",
+      "if number % 2 == 0:",
+      "print(\"Even\")",
+      "else:",
+      "print(\"Odd\")",
+      "print(\"Even\" if number % 2)",
+      "@coding_knowladge"
+    ],
+    "ui_elements": [
+      "code editor window"
+    ]
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/coding_tutorial/Junior vs senior python developer \ud83d\udc0d \uff5c #python #coding #programming #shorts  @Codingknowledge-yt.mp4",
+    "video_name": "Junior vs senior python developer \ud83d\udc0d \uff5c #python #coding #programming #shorts  @Codingknowledge-yt.mp4",
+    "frame_count": 17,
+    "frames_sent_to_llm": 8,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[outro jingle]",
+    "transcript_english": "[another jingle]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "The phrase is a descriptive note within the transcript, indicating that another musical jingle is playing. The translation is direct and literal.",
+    "processing_time_sec": 27.9
+  }
+}

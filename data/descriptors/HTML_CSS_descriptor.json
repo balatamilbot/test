@@ -1,0 +1,86 @@
+{
+  "visual_elements": [
+    "text editor",
+    "source code",
+    "cursor"
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "screen_capture",
+  "environment": "text editor",
+  "audio_type": "silent",
+  "music_present": false,
+  "interaction_level": "none",
+  "content_signals": [
+    "coding",
+    "web development",
+    "css animation",
+    "tutorial"
+  ],
+  "behavioral_signals": [
+    "typing",
+    "programming"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The frames show a user writing HTML and CSS code in a text editor. They are creating a structure of divs and then styling them to create what appears to be an animated flame effect, defining colors, shapes, and a 'flicker' keyframe animation.",
+  "inferred_intent": "To demonstrate or teach how to create a CSS animation of a flame using HTML and CSS.",
+  "content_category_hints": [
+    "Education",
+    "Technology",
+    "How-to & Style",
+    "Programming"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": true,
+    "programming_language": "HTML, CSS",
+    "text_on_screen": [
+      "Learning Axis.html",
+      "<!DOCTYPE html>",
+      "<html>",
+      "<head>",
+      "<style>",
+      "<body>",
+      ".container",
+      ".flame",
+      "@keyframes flicker"
+    ],
+    "ui_elements": [
+      "menu bar",
+      "file tabs",
+      "scrollbar",
+      "status bar",
+      "code editor window"
+    ]
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/test_files/HTML_CSS.mp4",
+    "video_name": "HTML_CSS.mp4",
+    "frame_count": 58,
+    "frames_sent_to_llm": 8,
+    "language_code": "sh",
+    "language_name": "SH",
+    "transcript_raw": "[typing]",
+    "transcript_english": "[typing]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "The source text is a sound effect description, not spoken language. It has been transcribed directly into English.",
+    "processing_time_sec": 36.2
+  }
+}

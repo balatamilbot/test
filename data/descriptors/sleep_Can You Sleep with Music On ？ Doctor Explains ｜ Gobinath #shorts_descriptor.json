@@ -1,0 +1,83 @@
+{
+  "visual_elements": [
+    "Man",
+    "Microphone",
+    "On-screen Text",
+    "Studio Setting"
+  ],
+  "has_host": true,
+  "host_count": 2,
+  "host_activity": [
+    "speaking",
+    "discussing",
+    "interview"
+  ],
+  "scene_type": "indoor",
+  "environment": "podcast studio",
+  "audio_type": "speech",
+  "music_present": false,
+  "interaction_level": "medium",
+  "content_signals": [
+    "health & wellness",
+    "sleep habits",
+    "advice",
+    "technology use"
+  ],
+  "behavioral_signals": [
+    "discussion",
+    "interview",
+    "giving advice"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "A speaker discusses the common habit of sleeping while listening to music with earbuds. He advises that it's better to listen to low-volume audio from a nearby device, like a radio, rather than directly in the ear.",
+  "inferred_intent": "to inform and advise",
+  "content_category_hints": [
+    "Health & Wellness",
+    "Lifestyle",
+    "Education",
+    "Podcast"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [
+      "MUSIC & SLEEP",
+      "GOBINATH"
+    ],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/sleep/sleep_Can You Sleep with Music On \uff1f Doctor Explains \uff5c Gobinath #shorts.mp4",
+    "video_name": "sleep_Can You Sleep with Music On \uff1f Doctor Explains \uff5c Gobinath #shorts.mp4",
+    "frame_count": 28,
+    "frames_sent_to_llm": 8,
+    "language_code": "tam",
+    "language_name": "TAM",
+    "transcript_raw": "\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1 \u0b95\u0bc7\u0b9f\u0bcd\u0b9f\u0bc1\u0b95\u0bbf\u0b9f\u0bcd\u0b9f\u0bc7 \u0ba4\u0bc2\u0b99\u0bcd\u0b95\u0ba3\u0bc1\u0bae\u0bcd. \u0b85\u0baa\u0bcd\u0baa \u0ba8\u0bb2\u0bcd\u0bb2\u0bbe \u0ba4\u0bc2\u0b95\u0bcd\u0b95\u0bae\u0bcd \u0bb5\u0ba8\u0bcd\u0ba4\u0bc1\u0bb0\u0bc1\u0bae\u0bcd. \u0b87\u0baa\u0bcd\u0baa \u0bb5\u0ba8\u0bcd\u0ba4\u0bc1 \u0ba8\u0bbf\u0bb1\u0bc8\u0baf airpods \u0b93\u0b9f \u0ba4\u0bc2\u0b99\u0bcd\u0b95\u0bc1\u0bb1\u0bbe\u0b99\u0bcd\u0b95. \u0b87\u0baa\u0bcd\u0baa \u0bb0\u0bca\u0bae\u0bcd\u0baa \u0b85\u0ba4\u0bbf\u0b95\u0bae\u0bcd \u0b85\u0baa\u0bcd\u0baa\u0b9f\u0bbf\u0ba9\u0bcd\u0ba9\u0bc1 \u0b9a\u0bca\u0bb2\u0bcd\u0bb1\u0bbe\u0b99\u0bcd\u0b95. \u0b92\u0bb0\u0bc1 study \u0baa\u0bbe\u0ba4\u0bcd\u0ba4\u0bc7\u0ba9\u0bcd. \u0b85\u0ba8\u0bcd\u0ba4 numbers \u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bc1 correct \u0b86 \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bb2. \u0b85\u0ba4\u0bbf\u0b95\u0bae\u0bbe\u0ba9 \u0baa\u0bc7\u0bb0\u0bcd \u0bb5\u0ba8\u0bcd\u0ba4\u0bc1 \u0b95\u0bc1\u0bb1\u0bbf\u0baa\u0bcd\u0baa\u0bbe\u0b95 \u0b87\u0bb3\u0bae\u0bcd \u0ba4\u0bb0\u0bc8\u0baf\u0bc8\u0b9a\u0bcd \u0b9a\u0bc7\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1 \u0b95\u0bc7\u0b9f\u0bcd\u0b9f\u0bc1\u0b95\u0bbf\u0b9f\u0bcd\u0b9f\u0bc7 \u0ba4\u0bc2\u0b99\u0bcd\u0b95\u0bc1\u0bb1\u0bbe\u0b99\u0bcd\u0b95. It's fine. But \u0b95\u0bbe\u0ba4\u0bc1\u0bb2 \u0bae\u0bbe\u0b9f\u0bcd\u0b9f\u0bbf\u0b9f\u0bcd\u0b9f\u0bc1 \u0ba4\u0bc2\u0b99\u0bcd\u0b95\u0bc1\u0bb1\u0ba4\u0bc1\u0b99\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1 direct \u0b86 you are putting sound into the ear. \u0b85\u0ba4\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b9a\u0bbf\u0ba9\u0bcd\u0ba9\u0ba4\u0bbe low volume \u0bb2 some, sometimes \u0b92\u0bb0\u0bc1 radio \u0bae\u0bbe\u0ba4\u0bbf\u0bb0\u0bbf \u0baa\u0b95\u0bcd\u0b95\u0ba4\u0bcd\u0ba4\u0bc1\u0bb2 \u0bb5\u0b9a\u0bcd\u0b9a\u0bbf\u0b9f\u0bcd\u0b9f\u0bc1 that's fine. That's fine. That's fine.",
+    "transcript_english": "You gotta sleep while listening to a song. Then you'll get good sleep. Nowadays, a lot of people sleep with AirPods. They say it's very common now. I saw a study. I don't remember the numbers correctly. A lot of people, especially those from the younger generation, sleep while listening to songs. It's fine. But sleeping with them plugged into your ear means you are directly putting sound into the ear. Instead of that, something small on low volume, sometimes like a radio next to you, that's fine. That's fine. That's fine.",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": [
+        "Casual",
+        "Informative",
+        "Slightly Cautionary"
+      ]
+    },
+    "translation_notes": "The phrase \"\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1 \u0b95\u0bc7\u0b9f\u0bcd\u0b9f\u0bc1\u0b95\u0bbf\u0b9f\u0bcd\u0b9f\u0bc7 \u0ba4\u0bc2\u0b99\u0bcd\u0b95\u0ba3\u0bc1\u0bae\u0bcd\" is translated as \"You gotta sleep while listening to a song\" to capture the colloquial, almost prescriptive tone of a common habit. \"\u0b87\u0bb3\u0bae\u0bcd \u0ba4\u0bb0\u0bc8\u0baf\u0bc8\u0b9a\u0bcd \u0b9a\u0bc7\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bcd\" is idiomatically translated as \"the younger generation.\" The speaker's code-switching into English (\"It's fine\", \"direct ah\") is preserved. The emphatic, slightly dismissive repetition of \"That's fine\" at the end is maintained to reflect the original cadence and tone.",
+    "processing_time_sec": 38.1
+  }
+}

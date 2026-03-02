@@ -1,0 +1,94 @@
+{
+  "visual_elements": [
+    "code editor",
+    "web browser",
+    "css code",
+    "user interface",
+    "sign-in form",
+    "text input fields",
+    "button"
+  ],
+  "has_host": true,
+  "host_count": 1,
+  "host_activity": "coding a sign-in form using CSS, with changes being reflected live in a web browser.",
+  "scene_type": "screen_capture",
+  "environment": "code editor",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "none",
+  "content_signals": [
+    "code_editor",
+    "tutorial_explanation",
+    "web_development",
+    "css_styling"
+  ],
+  "behavioral_signals": [
+    "demonstration"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The audio consists of a background jingle with no spoken words.",
+  "inferred_intent": "To demonstrate or teach how to style a web-based sign-in form using CSS.",
+  "content_category_hints": [
+    "Technology",
+    "Programming",
+    "Web Development",
+    "Tutorials"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": true,
+    "programming_language": "CSS",
+    "text_on_screen": [
+      "SignIn to your account",
+      "Full Name",
+      "Email",
+      "Password",
+      "Submit",
+      "New here ? Create Account",
+      "CodeByGaurav.css",
+      "padding: 0;",
+      "box-sizing: border-box;",
+      "font-family: sans-serif;",
+      "display: flex;",
+      "justify-content: center;",
+      "align-items: center;",
+      "background: linear-gradient(135deg, #0034de, #006eff);"
+    ],
+    "ui_elements": [
+      "text input fields",
+      "buttons",
+      "text labels",
+      "code editor interface",
+      "web browser tabs"
+    ]
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/coding_tutorial/\ud83d\udd10 Simple Sign In Form UI using HTML & CSS #webdevelopment #coding #htmlcss #shorts.mp4",
+    "video_name": "\ud83d\udd10 Simple Sign In Form UI using HTML & CSS #webdevelopment #coding #htmlcss #shorts.mp4",
+    "frame_count": 22,
+    "frames_sent_to_llm": 8,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[outro jingle]",
+    "transcript_english": "[another jingle]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "The original text '[outro jingle]' is a non-verbal cue indicating a sound, literally translating to 'another jingle'. The translation maintains this descriptive function.",
+    "processing_time_sec": 24.1
+  }
+}

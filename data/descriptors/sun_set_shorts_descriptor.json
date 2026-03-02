@@ -1,0 +1,69 @@
+{
+  "visual_elements": [
+    "sunset",
+    "ocean",
+    "clouds",
+    "birds",
+    "silhouette",
+    "landscape"
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "outdoor",
+  "environment": "ocean coastline",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "none",
+  "content_signals": [
+    "nature",
+    "scenery",
+    "relaxation",
+    "travel"
+  ],
+  "behavioral_signals": [],
+  "exclusion_signals": [],
+  "transcript_summary": "The audio consists of a musical jingle with no spoken words.",
+  "inferred_intent": "To share a beautiful and serene natural scene, likely for aesthetic appreciation, relaxation, or to evoke a sense of peace.",
+  "content_category_hints": [
+    "Nature & Outdoors",
+    "Travel",
+    "Ambiance & Relaxation"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/outdoor_nature/sun_set_shorts.mp4",
+    "video_name": "sun_set_shorts.mp4",
+    "frame_count": 8,
+    "frames_sent_to_llm": 8,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[outro jingle]",
+    "transcript_english": "[another jingle]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "This is a neutral, descriptive stage direction indicating that another jingle is playing. The original Portuguese '[outro jingle]' literally translates to '[another jingle]' and carries no specific emotional tone.",
+    "processing_time_sec": 24.0
+  }
+}

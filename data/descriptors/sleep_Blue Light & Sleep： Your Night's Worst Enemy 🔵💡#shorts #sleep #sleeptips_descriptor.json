@@ -1,0 +1,90 @@
+{
+  "visual_elements": [
+    "Host speaking",
+    "Digital screen display",
+    "Text overlay",
+    "Stock footage",
+    "Animation"
+  ],
+  "has_host": true,
+  "host_count": 1,
+  "host_activity": [
+    "Presenting",
+    "Explaining",
+    "Gesturing"
+  ],
+  "scene_type": "mixed",
+  "environment": "Studio",
+  "audio_type": "speech",
+  "music_present": false,
+  "interaction_level": "none",
+  "content_signals": [
+    "Health & Wellness",
+    "Educational",
+    "Advice",
+    "Expertise"
+  ],
+  "behavioral_signals": [
+    "Direct address",
+    "Gesturing"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The host presents her third tip for a good night's sleep: maintaining a regular sleep schedule. She warns that blue light from electronic devices at night can disrupt circadian rhythms by tricking the brain into thinking it's midday.",
+  "inferred_intent": "To educate viewers on sleep hygiene and promote the host's book.",
+  "content_category_hints": [
+    "Health & Wellness",
+    "Education",
+    "Self-Help"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [
+      "The Dr. Janine Show",
+      "5 Tips For A Good Night's Sleep",
+      "#1 Sunrise",
+      "#2 Open Window",
+      "#3 Sleep Schedule",
+      "CIRCADIAN RHYTHMS AND SLEEP SCHEDULE",
+      "TIP NUMBER THREE",
+      "REGULAR SLEEP",
+      "NOT UP AT NIGHT",
+      "YOUR DEVICES",
+      "MECHANISMS,",
+      "THAT IT'S 12 NOON,",
+      "ALL THINGS",
+      "SCHEDULE"
+    ],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/sleep/sleep_Blue Light & Sleep\uff1a Your Night's Worst Enemy \ud83d\udd35\ud83d\udca1#shorts #sleep #sleeptips.mp4",
+    "video_name": "sleep_Blue Light & Sleep\uff1a Your Night's Worst Enemy \ud83d\udd35\ud83d\udca1#shorts #sleep #sleeptips.mp4",
+    "frame_count": 31,
+    "frames_sent_to_llm": 8,
+    "language_code": "eng",
+    "language_name": "ENG",
+    "transcript_raw": "Okay, tip number three is to have a regular sleep schedule. So you wanna make sure that you're getting to bed on time, not up at night on your devices, okay? 'Cause that blue light from your devices and your screens is telling your clocks and your clock mechanisms, your brain, that it is the middle of the day, that it's twelve noon, all right? Because it tends to be higher in that blue wavelength. So th- these are all things that you're gonna learn in my book, but this is important. You wanna get on a regular sleep schedule and have it regular and-",
+    "transcript_english": "Okay, tip number three is to have a regular sleep schedule. So you wanna make sure that you're getting to bed on time, not up at night on your devices, okay? 'Cause that blue light from your devices and your screens is telling your clocks and your clock mechanisms, your brain, that it is the middle of the day, that it's twelve noon, all right? Because it tends to be higher in that blue wavelength. So th- these are all things that you're gonna learn in my book, but this is important. You wanna get on a regular sleep schedule and have it regular and-",
+    "tone_analysis": {
+      "sentiment": "unknown",
+      "aggression_level": "unknown",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "Already English or empty",
+    "processing_time_sec": 20.3
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "visual_elements": [
+    "code editor",
+    "man with headphones",
+    "microphone",
+    "JavaScript code",
+    "terminal output",
+    "indoor room",
+    "plant"
+  ],
+  "has_host": true,
+  "host_count": 1,
+  "host_activity": "explaining and writing JavaScript code while looking at the camera",
+  "scene_type": "mixed",
+  "environment": "code editor",
+  "audio_type": "speech",
+  "music_present": false,
+  "interaction_level": "medium",
+  "content_signals": [
+    "code_editor",
+    "tutorial_explanation",
+    "programming",
+    "screen_sharing"
+  ],
+  "behavioral_signals": [
+    "verbal_explanation",
+    "demonstration"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The speaker demonstrates how to manipulate a string in JavaScript by chaining several methods. He splits the string into characters, attempts to parse them into integers, filters out the non-numeric results, sums the remaining numbers, and then converts the sum back into a reversed string.",
+  "inferred_intent": "To educate or entertain viewers by demonstrating a complex and somewhat esoteric chain of JavaScript methods to transform data.",
+  "content_category_hints": [
+    "Technology",
+    "Education",
+    "Programming",
+    "Software Development",
+    "JavaScript"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": true,
+    "programming_language": "JavaScript",
+    "text_on_screen": [
+      "const output =",
+      "\"what's your perfect first date?\"",
+      ".split('')",
+      ".map(parseInt)",
+      ".filter(a => a)",
+      ".reduce((a, b) => a + b)",
+      ".toString()",
+      ".reverse()",
+      "playground.js",
+      "TERMINAL",
+      "[ NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 14, 12, NaN, NaN, NaN, 15, NaN, 18, NaN, NaN, NaN, NaN, NaN, 13, 10, NaN, 14, NaN ]"
+    ],
+    "ui_elements": [
+      "code editor interface",
+      "file tab",
+      "terminal window",
+      "code suggestions tooltip"
+    ]
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/coding_tutorial/The best thing you can do with JavaScript #javascript #programming.mp4",
+    "video_name": "The best thing you can do with JavaScript #javascript #programming.mp4",
+    "frame_count": 36,
+    "frames_sent_to_llm": 8,
+    "language_code": "eng",
+    "language_name": "ENG",
+    "transcript_raw": "In JavaScript, you can take a string like this and split it into an array of all its individual characters. You could then map over each character and run a function like parseint to convert every character to a number, which gives you a lot of NaNs and some weird numbers. But if we filter just for the numbers that are not NaN, then we get an array of some random numbers, which we could then reduce to sum them all together, which would look like this. Then we could convert that back to a string, which we could then split again, reverse, and then join.",
+    "transcript_english": "In JavaScript, you can take a string like this and split it into an array of all its individual characters. You could then map over each character and run a function like parseint to convert every character to a number, which gives you a lot of NaNs and some weird numbers. But if we filter just for the numbers that are not NaN, then we get an array of some random numbers, which we could then reduce to sum them all together, which would look like this. Then we could convert that back to a string, which we could then split again, reverse, and then join.",
+    "tone_analysis": {
+      "sentiment": "unknown",
+      "aggression_level": "unknown",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "Already in English or empty",
+    "processing_time_sec": 23.8
+  }
+}

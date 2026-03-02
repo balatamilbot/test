@@ -1,0 +1,89 @@
+{
+  "visual_elements": [
+    "split screen",
+    "code editor",
+    "HTML code",
+    "text labels",
+    "watermark",
+    "syntax highlighting"
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "screen_capture",
+  "environment": "code editor",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "none",
+  "content_signals": [
+    "code_editor",
+    "programming",
+    "tutorial_explanation",
+    "comparison"
+  ],
+  "behavioral_signals": [
+    "visual_demonstration"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The audio consists of a non-verbal jingle with no spoken words.",
+  "inferred_intent": "To demonstrate an efficient coding shortcut (Emmet) for creating repetitive HTML elements by contrasting a 'junior' developer's manual method with a 'senior' developer's faster technique.",
+  "content_category_hints": [
+    "Technology",
+    "Education",
+    "Programming",
+    "Web Development",
+    "Tutorials"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": true,
+    "programming_language": "HTML",
+    "text_on_screen": [
+      "Junior",
+      "Senior",
+      "<h1>title 1</h1>",
+      "<h2>title 2</h2>",
+      "<h3>title 3</h3>",
+      "h${title $}*3",
+      "\u062a\u0639\u0644\u0645 - Programming"
+    ],
+    "ui_elements": [
+      "code editor",
+      "text input",
+      "line numbers",
+      "syntax highlighting",
+      "code suggestion pop-up"
+    ]
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/coding_tutorial/Junior Vs Senior Frontend  developer  programming javascript html coding css html5 webdevelopment \ud83d\udcbb\ud83c\udf10.mp4",
+    "video_name": "Junior Vs Senior Frontend  developer  programming javascript html coding css html5 webdevelopment \ud83d\udcbb\ud83c\udf10.mp4",
+    "frame_count": 15,
+    "frames_sent_to_llm": 8,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[outro jingle]",
+    "transcript_english": "[another jingle]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": [
+        "Descriptive sound cue"
+      ]
+    },
+    "translation_notes": "This is a descriptive, non-speech sound cue. The translation from 'outro jingle' to 'another jingle' is direct and literal.",
+    "processing_time_sec": 30.8
+  }
+}

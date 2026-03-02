@@ -1,0 +1,92 @@
+{
+  "visual_elements": [
+    {
+      "element_type": "scenery",
+      "description": "A majestic, rugged mountain with snow-capped peaks towering over a lush green valley. A river flows through the valley, and a herd of cows grazes on the grassy banks."
+    },
+    {
+      "element_type": "scenery",
+      "description": "A person walking on a path next to a fast-flowing river in a valley with rolling green hills and houses in the background."
+    },
+    {
+      "element_type": "scenery",
+      "description": "A close-up of fresh water flowing from a tap into a wooden trough, with a scenic mountain landscape in the background."
+    },
+    {
+      "element_type": "animal",
+      "description": "A flock of white, long-haired goats grazing on a vibrant green hillside, with a village and mountains in the background."
+    },
+    {
+      "element_type": "animal",
+      "description": "Several cows walking through a green pasture in a mountain village, with traditional houses and snow-covered peaks visible."
+    },
+    {
+      "element_type": "scenery",
+      "description": "A stunning, turquoise-colored alpine lake surrounded by towering, partially snow-covered mountains."
+    }
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "outdoor",
+  "environment": "Alpine mountain landscape",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "none",
+  "content_signals": [
+    "Travel & Tourism",
+    "Nature",
+    "Landscape Videography",
+    "Rural Life"
+  ],
+  "behavioral_signals": [
+    "Relaxing",
+    "Aspirational",
+    "Aesthetic"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The video has no spoken words, only background music indicated as a jingle.",
+  "inferred_intent": "To showcase the serene and picturesque beauty of a mountainous region, likely the Swiss Alps, evoking feelings of peace and wanderlust.",
+  "content_category_hints": [
+    "Travel",
+    "Nature",
+    "Scenery",
+    "Animals"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/test_files/swiss.mp4",
+    "video_name": "swiss.mp4",
+    "frame_count": 11,
+    "frames_sent_to_llm": 8,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[outro jingle]",
+    "transcript_english": "[another jingle]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "The phrase '[outro jingle]' is a simple, neutral sound cue. 'Outro' means 'another'. The word 'jingle' is an English loanword used in Portuguese. The brackets are preserved to indicate a non-dialogue sound event.",
+    "processing_time_sec": 27.0
+  }
+}

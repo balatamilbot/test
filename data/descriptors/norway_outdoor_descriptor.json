@@ -1,0 +1,73 @@
+{
+  "visual_elements": [
+    "River",
+    "Mountains",
+    "Waterfall",
+    "Bridge",
+    "Trees",
+    "Snow",
+    "Lake",
+    "Valley",
+    "Houses",
+    "Road"
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "outdoor",
+  "environment": "Mountain valley",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "none",
+  "content_signals": [
+    "Travel",
+    "Nature",
+    "Scenery",
+    "Drone footage"
+  ],
+  "behavioral_signals": [],
+  "exclusion_signals": [],
+  "transcript_summary": "The provided transcript indicates the audio consists of a musical jingle with no spoken words.",
+  "inferred_intent": "To showcase a scenic and beautiful natural landscape, likely for tourism promotion or to share aesthetic content.",
+  "content_category_hints": [
+    "Travel",
+    "Nature & Outdoors",
+    "Scenery & Landscapes"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/outdoor_nature/norway_outdoor.mp4",
+    "video_name": "norway_outdoor.mp4",
+    "frame_count": 10,
+    "frames_sent_to_llm": 8,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[outro jingle]",
+    "transcript_english": "[another jingle]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "This is a descriptive, non-dialogue element indicating a sound effect. The tone is neutral and informational.",
+    "processing_time_sec": 22.7
+  }
+}

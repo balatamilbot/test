@@ -1,0 +1,68 @@
+{
+  "visual_elements": [
+    {
+      "element_type": "text",
+      "description": "The text 'Hey guys' is displayed in a black, sans-serif font, centered on a plain white background."
+    }
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "screen_capture",
+  "environment": "not_applicable",
+  "audio_type": "mixed",
+  "music_present": true,
+  "interaction_level": "high",
+  "content_signals": [
+    "engagement_baiting",
+    "call_to_action",
+    "clickbait"
+  ],
+  "behavioral_signals": [],
+  "exclusion_signals": [],
+  "transcript_summary": "The creator claims to have a trick that can make the viewer fall asleep in 10 seconds. Before demonstrating, they use engagement baiting by asking viewers to like, subscribe, and comment.",
+  "inferred_intent": "engagement_farming",
+  "content_category_hints": [
+    "entertainment",
+    "how-to & style",
+    "clickbait"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [
+      "Hey guys"
+    ],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.95,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/sleep/sleep_I Will Make You Sleep In 10 Seconds...\ud83d\ude34(100%Real).mp4",
+    "video_name": "sleep_I Will Make You Sleep In 10 Seconds...\ud83d\ude34(100%Real).mp4",
+    "frame_count": 1,
+    "frames_sent_to_llm": 1,
+    "language_code": "eng",
+    "language_name": "ENG",
+    "transcript_raw": "Hey guys, I will make you sleep in 10 seconds. Yep, you heard it right. In this video, I have finally found a amazing trick which can actually make you feel like you have to sleep. Yes, this trick really works. So let's see if you feel sleepy or not. Are you ready? Only some hot people can like and subscribe and comment, \"I am amazing,\" before I start the trick. [bell dinging] Okay, guys, don't skip the video or the trick may not work. Now, keep looking at the center of this video and relax your body. [gentle music] So are you feeling sleepy, even a little bit? Tell me in the comments. Good luck.",
+    "transcript_english": "Hey guys, I will make you sleep in 10 seconds. Yep, you heard it right. In this video, I have finally found a amazing trick which can actually make you feel like you have to sleep. Yes, this trick really works. So let's see if you feel sleepy or not. Are you ready? Only some hot people can like and subscribe and comment, \"I am amazing,\" before I start the trick. [bell dinging] Okay, guys, don't skip the video or the trick may not work. Now, keep looking at the center of this video and relax your body. [gentle music] So are you feeling sleepy, even a little bit? Tell me in the comments. Good luck.",
+    "tone_analysis": {
+      "sentiment": "unknown",
+      "aggression_level": "unknown",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "Already English or empty",
+    "processing_time_sec": 20.3
+  }
+}

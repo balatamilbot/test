@@ -1,0 +1,74 @@
+{
+  "visual_elements": [
+    "River",
+    "Forest",
+    "Trees",
+    "Water",
+    "Sunlight"
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "outdoor",
+  "environment": "Forest and river",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "none",
+  "content_signals": [
+    "Nature",
+    "Travel",
+    "Hiking"
+  ],
+  "behavioral_signals": [
+    "Aesthetic video",
+    "Cinematic shots"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The audio consists of a jingle, with no spoken words.",
+  "inferred_intent": "To showcase the natural beauty of a specific hiking trail or location (Juniper Trails in Radium, BC), likely for a travel-themed video.",
+  "content_category_hints": [
+    "Travel & Outdoors",
+    "Nature & Scenery"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [
+      "Juniper Trails",
+      "Radium BC"
+    ],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/outdoor_nature/water_fall.mp4",
+    "video_name": "water_fall.mp4",
+    "frame_count": 17,
+    "frames_sent_to_llm": 8,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[outro jingle]",
+    "transcript_english": "[another jingle]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": [
+        "Descriptive sound cue"
+      ]
+    },
+    "translation_notes": "The phrase '[outro jingle]' is a descriptive sound cue within the transcript, indicating a sound effect rather than spoken dialogue. 'Outro' directly translates to 'another'.",
+    "processing_time_sec": 26.9
+  }
+}

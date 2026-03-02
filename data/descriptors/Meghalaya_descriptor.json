@@ -1,0 +1,74 @@
+{
+  "visual_elements": [
+    "waterfall",
+    "mountain",
+    "road",
+    "car",
+    "people",
+    "forest",
+    "sun",
+    "sky"
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "outdoor",
+  "environment": "natural landscape",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "none",
+  "content_signals": [
+    "travel",
+    "nature",
+    "scenery",
+    "tourism"
+  ],
+  "behavioral_signals": [],
+  "exclusion_signals": [],
+  "transcript_summary": "The video does not contain speech, only background music.",
+  "inferred_intent": "To showcase the scenic beauty of waterfalls in Meghalaya, India, likely to promote tourism or share a travel experience.",
+  "content_category_hints": [
+    "Travel & Tourism",
+    "Nature & Outdoors"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [
+      "Meghalaya",
+      "Right now",
+      "@wanderlustwithamit"
+    ],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/test_files/Meghalaya.mp4",
+    "video_name": "Meghalaya.mp4",
+    "frame_count": 7,
+    "frames_sent_to_llm": 7,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[m\u00fasica \u00e1rabe]",
+    "transcript_english": "[Arabic music]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "This is a non-verbal sound cue, describing the genre of music being played.",
+    "processing_time_sec": 27.0
+  }
+}

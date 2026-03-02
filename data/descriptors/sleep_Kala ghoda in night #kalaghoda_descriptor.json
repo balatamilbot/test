@@ -1,0 +1,86 @@
+{
+  "visual_elements": [
+    "A man with distinctive thick eyebrows",
+    "A city street at night",
+    "Streetlights",
+    "Parked vehicles",
+    "Buildings",
+    "Trees"
+  ],
+  "has_host": true,
+  "host_count": 1,
+  "host_activity": [
+    "Speaking to the camera",
+    "Walking",
+    "Vlogging"
+  ],
+  "scene_type": "outdoor",
+  "environment": "City street at night",
+  "audio_type": "speech",
+  "music_present": false,
+  "interaction_level": "high",
+  "content_signals": [
+    "Vlog",
+    "Storytelling",
+    "Humor"
+  ],
+  "behavioral_signals": [
+    "Direct-to-camera address",
+    "Boasting",
+    "Mock-warning"
+  ],
+  "exclusion_signals": [
+    "Not an advertisement",
+    "Not political content",
+    "Not news reporting",
+    "Not educational content"
+  ],
+  "transcript_summary": "A man is vlogging at night from the CST/Kala Ghoda area, humorously claiming it's haunted and jokingly warning viewers not to visit alone, using profane language for comedic effect.",
+  "inferred_intent": "To entertain viewers with a humorous and slightly spooky nighttime tour of a city area, creating a personal vlog-style video.",
+  "content_category_hints": [
+    "Vlogging",
+    "Comedy",
+    "Travel",
+    "Lifestyle"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": true,
+    "aggression_level": "moderate",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.95,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/sleep/sleep_Kala ghoda in night #kalaghoda.mp4",
+    "video_name": "sleep_Kala ghoda in night #kalaghoda.mp4",
+    "frame_count": 31,
+    "frames_sent_to_llm": 8,
+    "language_code": "hin",
+    "language_name": "HIN",
+    "transcript_raw": "So guys night \u0915\u0947 time \u092a\u0947 \u0907\u0927\u0930 \u092e\u093e\u0939\u094c\u0932 \u0926\u0947\u0916\u094b\u0964 \u0907\u0938 time \u092a\u0947 \u092e\u0948\u0902 CST \u092e\u0947\u0902 \u0939\u0942\u0902\u0964 \u0915\u093e\u0932\u093e \u0918\u094b\u095c\u093e \u0915\u0947 \u0906\u0938\u092a\u093e\u0938 \u092e\u0948\u0902 \u0918\u0942\u092e \u0930\u0939\u093e \u0939\u0942\u0902 \u0914\u0930 \u092e\u0947\u0930\u0947 \u0915\u094b confirm \u092a\u0924\u093e \u0939\u0948 guys \u0915\u093f \u0907\u0924\u0928\u0947 time \u092a\u0947 \u0924\u0941\u092e \u092f\u0939\u093e\u0902 \u092a\u0930 \u0928\u0939\u0940\u0902 \u0918\u0942\u092e\u0924\u0947 \u0930\u0939\u094b\u0917\u0947\u0964 \u0907\u0938\u0915\u0947 \u0932\u093f\u090f \u092e\u0948\u0902 \u0924\u0941\u092e\u0915\u094b area \u0926\u093f\u0916\u093e \u0930\u0939\u093e \u0939\u0942\u0902\u0964 \u092e\u0924\u0932\u092c \u092a\u0915\u094d\u0915\u093e guys \u092f\u0939\u093e\u0902 \u0930\u093e\u0924 \u092e\u0947\u0902 \u092d\u0942\u0924 \u0918\u0942\u092e\u0924\u0947 \u0930\u0939\u0947\u0902\u0917\u0947\u0964 \u0926\u0947\u0916 \u0930\u0939\u0947 \u0939\u094b \u0915\u093f \u0905\u0917\u0930 \u0924\u0941\u092e \u092d\u0942\u0924 \u0938\u0947 \u092e\u093f\u0932\u0928\u093e \u091a\u093e\u0939\u0924\u0947 \u0939\u094b \u0924\u094b \u092a\u0939\u0932\u0947 \u0924\u094b \u0924\u0941\u092e \u0905\u0915\u0947\u0932\u0947 \u0906\u0928\u093e \u092e\u0924\u0964 \u0924\u0941\u092e\u0915\u094b \u092e\u0947\u0930\u0947 \u0938\u093e\u0925 \u0939\u0940 \u0906\u0928\u093e \u092a\u0921\u093c\u0947\u0917\u093e\u0964 \u0928\u0939\u0940\u0902 \u0924\u094b \u092d\u0942\u0924 \u0932\u094b\u0917 \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u0940 \u0917\u093e\u0921\u093c \u092d\u0930\u0947\u0902\u0917\u0947 \u091c\u094b \u0915\u093f \u092e\u0948\u0902 \u091a\u093e\u0939\u0924\u093e \u0928\u0939\u0940\u0902\u0964 \u0913\u0915\u0947\u0964 \u0924\u094b \u092f\u0947 \u092e\u0948\u0902 \u0924\u0941\u092e\u0915\u094b \u092c\u094b\u0932\u0928\u093e \u091a\u093e\u0939\u0924\u093e \u0925\u093e guys night \u092e\u0947\u0902 \u0907\u0927\u0930 \u0906\u0928\u093e \u092e\u0924 \u0924\u094b \u0907\u0938 \u0924\u0930\u0939 \u092c\u094b\u0932\u0942\u0902\u0917\u093e \u0928\u0939\u0940\u0902\u0964 \u091a\u0932\u094b bye\u0964",
+    "transcript_english": "So guys, check out the vibe here at night. Right now, I'm in CST. I'm roaming around Kala Ghoda and I know for sure, guys, that you wouldn't be roaming around here at this time. That's why I'm showing you the area. I mean, for sure guys, ghosts must be roaming here at night. See? If you want to meet ghosts, first of all, don't come alone. You'll have to come with me. Otherwise, the ghosts will fuck you up, which I don't want. Okay. So this is what I wanted to tell you guys... don't come here at night... well, I'm not gonna say it like that. Alright, bye.",
+    "tone_analysis": {
+      "sentiment": "mixed",
+      "aggression_level": "moderate",
+      "bullying_detected": false,
+      "offensive_language": true,
+      "humor_present": true,
+      "notable_behaviors": [
+        "Boasting",
+        "Mock-warning",
+        "Use of vulgar slang for humorous effect"
+      ]
+    },
+    "translation_notes": "The speaker adopts a boastful, mock-serious tone. The phrase '\u0917\u093e\u0921\u093c \u092d\u0930\u0947\u0902\u0917\u0947' is a coarse and aggressive Hindi slang, literally 'will fill your ass,' translated as 'will fuck you up' to accurately preserve the offensive and threatening humor without sanitization. The final line, '...well, I'm not gonna say it like that,' is a playful retraction of his own warning, contributing to a casual, 'cool-guy' persona.",
+    "processing_time_sec": 40.8
+  }
+}

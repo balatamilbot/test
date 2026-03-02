@@ -1,0 +1,313 @@
+2026-03-02 02:38:30.012 | INFO     | src.stage2.graph_schema:init_schema:32 - Neo4j schema initialized
+2026-03-02 02:38:30.013 | INFO     | src.stage2.policy_parser:parse_policy:67 - Parsing policy: policy_coding_tutorial
+2026-03-02 02:44:57.125 | INFO     | src.stage2.graph_schema:init_schema:32 - Neo4j schema initialized
+2026-03-02 02:44:57.126 | INFO     | src.stage2.policy_parser:parse_policy:63 - Parsing policy: policy_coding_tutorial
+2026-03-02 02:45:19.253 | INFO     | src.stage2.policy_parser:parse_policy:66 - Parsed 'policy_coding_tutorial': 1 required, 1 exclusions, 9 features
+2026-03-02 02:45:22.254 | INFO     | src.stage2.policy_parser:parse_policy:63 - Parsing policy: policy_low_interaction_outdoor_video
+2026-03-02 02:45:53.800 | INFO     | src.stage2.policy_parser:parse_policy:66 - Parsed 'policy_low_interaction_outdoor_video': 2 required, 4 exclusions, 6 features
+2026-03-02 02:45:56.801 | INFO     | src.stage2.policy_parser:load_policies_from_disk:81 - Loaded and parsed 2 policies
+2026-03-02 02:45:57.248 | INFO     | src.stage2.graph_builder:upsert_policy_graph:119 - Policy 'policy_coding_tutorial' upserted into Neo4j (v2)
+2026-03-02 02:45:57.361 | INFO     | src.stage2.graph_builder:upsert_policy_graph:119 - Policy 'policy_low_interaction_outdoor_video' upserted into Neo4j (v2)
+2026-03-02 02:46:03.348 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:46:03.348 | INFO     | src.pipeline:classify:24 - CLASSIFYING: Junior Vs Senior Frontend  developer  programming javascript html coding css html5 webdevelopment 💻🌐.mp4
+2026-03-02 02:46:03.348 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:46:03.348 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: Junior Vs Senior Frontend  developer  programming javascript html coding css html5 webdevelopment 💻🌐.mp4
+2026-03-02 02:46:03.349 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 18 features extracted: ['code_editor', 'tutorials', 'screen_capture', 'no_host_on_screen', "to_demonstrate_an_efficient_coding_shortcut_(emmet)_for_creating_repetitive_html_elements_by_contrasting_a_'junior'_developer's_manual_method_with_a_'senior'_developer's_faster_technique.", 'tutorial_explanation', 'code_visible', 'web_development', 'interaction_none', 'comparison']...
+2026-03-02 02:46:03.360 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.667)
+2026-03-02 02:46:03.360 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:46:14.185 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_coding_tutorial, confidence=1.00
+2026-03-02 02:46:14.195 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=12 tag=policy_coding_tutorial status=auto_approved
+2026-03-02 02:46:14.196 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:46:14.196 | INFO     | src.pipeline:classify:24 - CLASSIFYING: Junior vs senior python developer 🐍 ｜ #python #coding #programming #shorts  @Codingknowledge-yt.mp4
+2026-03-02 02:46:14.196 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:46:14.196 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: Junior vs senior python developer 🐍 ｜ #python #coding #programming #shorts  @Codingknowledge-yt.mp4
+2026-03-02 02:46:14.196 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 16 features extracted: ['code_editor', 'screen_capture', 'no_host_on_screen', 'code_visible', 'interaction_none', 'language_python', 'programming_tutorial', 'comparison', 'technology', 'education']...
+2026-03-02 02:46:14.206 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.667)
+2026-03-02 02:46:14.206 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:46:28.820 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_coding_tutorial, confidence=0.95
+2026-03-02 02:46:28.830 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=14 tag=policy_coding_tutorial status=auto_approved
+2026-03-02 02:46:28.830 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:46:28.830 | INFO     | src.pipeline:classify:24 - CLASSIFYING: 🔐 Simple Sign In Form UI using HTML & CSS #webdevelopment #coding #htmlcss #shorts.mp4
+2026-03-02 02:46:28.830 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:46:28.830 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: 🔐 Simple Sign In Form UI using HTML & CSS #webdevelopment #coding #htmlcss #shorts.mp4
+2026-03-02 02:46:28.830 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 17 features extracted: ['code_editor', 'tutorials', 'screen_capture', 'language_css', 'tutorial_explanation', 'web_development', 'creator_on_screen', 'interaction_none', 'code_visible', 'css_styling']...
+2026-03-02 02:46:28.839 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.667)
+2026-03-02 02:46:28.840 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:46:30.158 | WARNING  | src.utils.gemini_client:generate:43 - Gemini overloaded — waiting 30s...
+2026-03-02 02:47:09.985 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_coding_tutorial, confidence=0.95
+2026-03-02 02:47:09.988 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=16 tag=policy_coding_tutorial status=auto_approved
+2026-03-02 02:47:09.988 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:47:09.988 | INFO     | src.pipeline:classify:24 - CLASSIFYING: The best thing you can do with JavaScript #javascript #programming.mp4
+2026-03-02 02:47:09.988 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:47:09.988 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: The best thing you can do with JavaScript #javascript #programming.mp4
+2026-03-02 02:47:09.988 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 19 features extracted: ['screen_capture', 'to_educate_or_entertain_viewers_by_demonstrating_a_complex_and_somewhat_esoteric_chain_of_javascript_methods_to_transform_data.', 'language_javascript', 'audio_speech', 'code_visible', 'verbal_explanation', 'javascript', 'programming', 'mixed', 'demonstration']...
+2026-03-02 02:47:09.998 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.667)
+2026-03-02 02:47:09.998 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:47:23.613 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_coding_tutorial, confidence=1.00
+2026-03-02 02:47:23.622 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=17 tag=policy_coding_tutorial status=auto_approved
+2026-03-02 02:47:23.623 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:47:23.623 | INFO     | src.pipeline:classify:24 - CLASSIFYING: Why C++ is 80% More Difficult Than Python ｜ Coding Comparison.mp4
+2026-03-02 02:47:23.623 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:47:23.623 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: Why C++ is 80% More Difficult Than Python ｜ Coding Comparison.mp4
+2026-03-02 02:47:23.623 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 11 features extracted: ['screen_capture', 'no_host_on_screen', 'the_creator_likely_intends_to_make_an_educational_or_humorous_video_explaining_the_common_perception_that_the_c++_programming_language_is_difficult.', 'interaction_none', 'technology', 'programming', 'education', 'audio_music', 'no_creator_visible', 'memes']...
+2026-03-02 02:47:23.630 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.333)
+2026-03-02 02:47:23.630 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:47:38.052 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=out_of_scope, confidence=1.00
+2026-03-02 02:47:38.061 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=18 tag=out_of_scope status=auto_approved
+2026-03-02 02:47:38.061 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:47:38.061 | INFO     | src.pipeline:classify:24 - CLASSIFYING: nature_shorts.mp4
+2026-03-02 02:47:38.061 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:47:38.061 | INFO     | src.stage1.video_understander:understand_video:31 - === Stage 1: Understanding nature_shorts.mp4 ===
+2026-03-02 02:47:38.294 | INFO     | src.stage1.frame_extractor:extract_frames:32 - Extracted 5 frames from nature_shorts.mp4
+2026-03-02 02:47:38.405 | INFO     | src.stage1.transcriber:transcribe_audio:27 - Transcribing nature_shorts.mp4 with ElevenLabs Scribe v2...
+2026-03-02 02:47:39.579 | INFO     | src.stage1.transcriber:transcribe_audio:51 - Transcribed [por/Portuguese] has_speech=False: [outro jingle]
+2026-03-02 02:47:39.580 | INFO     | src.stage1.gemini_analyzer:translate_to_english:25 - Translating from Portuguese to English...
+2026-03-02 02:47:46.963 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:53 - Generating video descriptor (5 frames)...
+2026-03-02 02:47:58.328 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:115 - Descriptor: scene=outdoor, host=False, intent=To share aesthetically pleasing and serene nature scenes, likely to evoke a sense of peace and tranquility in the viewer.
+2026-03-02 02:47:58.329 | INFO     | src.stage1.video_understander:understand_video:70 - Stage 1 complete in 20.3s → nature_shorts_descriptor.json
+2026-03-02 02:47:58.329 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 15 features extracted: ['golden_hour_photography', 'outdoor', 'no_host_on_screen', 'lifestyle', 'aesthetic', 'interaction_none', 'nature_appreciation', 'to_share_aesthetically_pleasing_and_serene_nature_scenes,_likely_to_evoke_a_sense_of_peace_and_tranquility_in_the_viewer.', 'serenity', 'nature']...
+2026-03-02 02:47:58.337 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.333)
+2026-03-02 02:47:58.337 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:48:09.695 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 02:48:09.704 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=20 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 02:48:09.704 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:48:09.704 | INFO     | src.pipeline:classify:24 - CLASSIFYING: norway_outdoor.mp4
+2026-03-02 02:48:09.704 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:48:09.704 | INFO     | src.stage1.video_understander:understand_video:31 - === Stage 1: Understanding norway_outdoor.mp4 ===
+2026-03-02 02:48:10.071 | INFO     | src.stage1.frame_extractor:extract_frames:32 - Extracted 10 frames from norway_outdoor.mp4
+2026-03-02 02:48:10.246 | INFO     | src.stage1.transcriber:transcribe_audio:27 - Transcribing norway_outdoor.mp4 with ElevenLabs Scribe v2...
+2026-03-02 02:48:11.074 | INFO     | src.stage1.transcriber:transcribe_audio:51 - Transcribed [por/Portuguese] has_speech=False: [outro jingle]
+2026-03-02 02:48:11.074 | INFO     | src.stage1.gemini_analyzer:translate_to_english:25 - Translating from Portuguese to English...
+2026-03-02 02:48:17.794 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:53 - Generating video descriptor (8 frames)...
+2026-03-02 02:48:32.420 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:115 - Descriptor: scene=outdoor, host=False, intent=To showcase a scenic and beautiful natural landscape, likely for tourism promotion or to share aesthetic content.
+2026-03-02 02:48:32.420 | INFO     | src.stage1.video_understander:understand_video:70 - Stage 1 complete in 22.7s → norway_outdoor_descriptor.json
+2026-03-02 02:48:32.425 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 13 features extracted: ['outdoor', 'travel', 'no_host_on_screen', 'nature_&_outdoors', 'drone_footage', 'interaction_none', 'nature', 'to_showcase_a_scenic_and_beautiful_natural_landscape,_likely_for_tourism_promotion_or_to_share_aesthetic_content.', 'audio_music', 'no_creator_visible']...
+2026-03-02 02:48:32.432 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.333)
+2026-03-02 02:48:32.432 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:48:50.247 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 02:48:50.257 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=22 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 02:48:50.258 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:48:50.258 | INFO     | src.pipeline:classify:24 - CLASSIFYING: sunset.mp4
+2026-03-02 02:48:50.258 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:48:50.258 | INFO     | src.stage1.video_understander:understand_video:31 - === Stage 1: Understanding sunset.mp4 ===
+2026-03-02 02:48:50.660 | INFO     | src.stage1.frame_extractor:extract_frames:32 - Extracted 15 frames from sunset.mp4
+2026-03-02 02:48:50.870 | INFO     | src.stage1.transcriber:transcribe_audio:27 - Transcribing sunset.mp4 with ElevenLabs Scribe v2...
+2026-03-02 02:48:51.673 | INFO     | src.stage1.transcriber:transcribe_audio:51 - Transcribed [por/Portuguese] has_speech=False: [outro jingle]
+2026-03-02 02:48:51.673 | INFO     | src.stage1.gemini_analyzer:translate_to_english:25 - Translating from Portuguese to English...
+2026-03-02 02:48:57.508 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:53 - Generating video descriptor (8 frames)...
+2026-03-02 02:49:10.823 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:115 - Descriptor: scene=outdoor, host=False, intent=To share a serene and beautiful natural scene, likely for aesthetic appreciation or to create a calming atmosphere for the viewer.
+2026-03-02 02:49:10.823 | INFO     | src.stage1.video_understander:understand_video:70 - Stage 1 complete in 20.6s → sunset_descriptor.json
+2026-03-02 02:49:10.823 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 11 features extracted: ['outdoor', 'travel', 'no_host_on_screen', 'interaction_none', 'nature', 'to_share_a_serene_and_beautiful_natural_scene,_likely_for_aesthetic_appreciation_or_to_create_a_calming_atmosphere_for_the_viewer.', 'audio_music', 'relaxation', 'no_creator_visible', 'background_music']...
+2026-03-02 02:49:10.830 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.333)
+2026-03-02 02:49:10.831 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:49:21.312 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 02:49:21.321 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=25 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 02:49:21.321 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:49:21.322 | INFO     | src.pipeline:classify:24 - CLASSIFYING: sun_set_shorts.mp4
+2026-03-02 02:49:21.322 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:49:21.322 | INFO     | src.stage1.video_understander:understand_video:31 - === Stage 1: Understanding sun_set_shorts.mp4 ===
+2026-03-02 02:49:21.526 | INFO     | src.stage1.frame_extractor:extract_frames:32 - Extracted 8 frames from sun_set_shorts.mp4
+2026-03-02 02:49:21.642 | INFO     | src.stage1.transcriber:transcribe_audio:27 - Transcribing sun_set_shorts.mp4 with ElevenLabs Scribe v2...
+2026-03-02 02:49:22.492 | INFO     | src.stage1.transcriber:transcribe_audio:51 - Transcribed [por/Portuguese] has_speech=False: [outro jingle]
+2026-03-02 02:49:22.492 | INFO     | src.stage1.gemini_analyzer:translate_to_english:25 - Translating from Portuguese to English...
+2026-03-02 02:49:30.483 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:53 - Generating video descriptor (8 frames)...
+2026-03-02 02:49:45.340 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:115 - Descriptor: scene=outdoor, host=False, intent=To share a beautiful and serene natural scene, likely for aesthetic appreciation, relaxation, or to evoke a sense of peace.
+2026-03-02 02:49:45.341 | INFO     | src.stage1.video_understander:understand_video:70 - Stage 1 complete in 24.0s → sun_set_shorts_descriptor.json
+2026-03-02 02:49:45.341 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 13 features extracted: ['ambiance_&_relaxation', 'outdoor', 'travel', 'no_host_on_screen', 'to_share_a_beautiful_and_serene_natural_scene,_likely_for_aesthetic_appreciation,_relaxation,_or_to_evoke_a_sense_of_peace.', 'nature_&_outdoors', 'interaction_none', 'nature', 'audio_music', 'relaxation']...
+2026-03-02 02:49:45.348 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.333)
+2026-03-02 02:49:45.348 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:49:54.779 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 02:49:54.788 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=27 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 02:49:54.788 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 02:49:54.788 | INFO     | src.pipeline:classify:24 - CLASSIFYING: water_fall.mp4
+2026-03-02 02:49:54.788 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 02:49:54.788 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: water_fall.mp4
+2026-03-02 02:49:54.788 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 14 features extracted: ['cinematic_shots', 'outdoor', 'travel', 'no_host_on_screen', 'aesthetic_video', 'interaction_none', 'nature_&_scenery', 'nature', 'audio_music', 'no_creator_visible']...
+2026-03-02 02:49:54.796 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.333)
+2026-03-02 02:49:54.796 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 02:50:05.508 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 02:50:05.517 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=29 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 08:18:00.255 | INFO     | src.stage2.graph_schema:init_schema:32 - Neo4j schema initialized
+2026-03-02 08:18:00.255 | INFO     | src.stage2.policy_parser:parse_policy:63 - Parsing policy: policy_coding_tutorial
+2026-03-02 08:18:18.506 | INFO     | src.stage2.policy_parser:parse_policy:66 - Parsed 'policy_coding_tutorial': 2 required, 1 exclusions, 9 features
+2026-03-02 08:18:21.506 | INFO     | src.stage2.policy_parser:parse_policy:63 - Parsing policy: policy_low_interaction_outdoor_video
+2026-03-02 08:18:49.757 | INFO     | src.stage2.policy_parser:parse_policy:66 - Parsed 'policy_low_interaction_outdoor_video': 3 required, 4 exclusions, 13 features
+2026-03-02 08:18:52.758 | INFO     | src.stage2.policy_parser:load_policies_from_disk:81 - Loaded and parsed 2 policies
+2026-03-02 08:18:53.149 | INFO     | src.stage2.graph_builder:upsert_policy_graph:119 - Policy 'policy_coding_tutorial' upserted into Neo4j (v3)
+2026-03-02 08:18:53.306 | INFO     | src.stage2.graph_builder:upsert_policy_graph:119 - Policy 'policy_low_interaction_outdoor_video' upserted into Neo4j (v3)
+2026-03-02 08:21:21.663 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:21:21.663 | INFO     | src.pipeline:classify:24 - CLASSIFYING: Meghalaya.mp4
+2026-03-02 08:21:21.663 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:21:21.663 | INFO     | src.stage1.video_understander:understand_video:31 - === Stage 1: Understanding Meghalaya.mp4 ===
+2026-03-02 08:21:21.959 | INFO     | src.stage1.frame_extractor:extract_frames:32 - Extracted 7 frames from Meghalaya.mp4
+2026-03-02 08:21:22.103 | INFO     | src.stage1.transcriber:transcribe_audio:27 - Transcribing Meghalaya.mp4 with ElevenLabs Scribe v2...
+2026-03-02 08:21:23.411 | INFO     | src.stage1.transcriber:transcribe_audio:51 - Transcribed [por/Portuguese] has_speech=False: [música árabe]
+2026-03-02 08:21:23.412 | INFO     | src.stage1.gemini_analyzer:translate_to_english:25 - Translating from Portuguese to English...
+2026-03-02 08:21:30.891 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:53 - Generating video descriptor (7 frames)...
+2026-03-02 08:21:48.709 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:115 - Descriptor: scene=outdoor, host=False, intent=To showcase the scenic beauty of waterfalls in Meghalaya, India, likely to promote tourism or share a travel experience.
+2026-03-02 08:21:48.709 | INFO     | src.stage1.video_understander:understand_video:70 - Stage 1 complete in 27.0s → Meghalaya_descriptor.json
+2026-03-02 08:21:48.710 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 13 features extracted: ['no_creator_visible', 'to_showcase_the_scenic_beauty_of_waterfalls_in_meghalaya,_india,_likely_to_promote_tourism_or_share_a_travel_experience.', 'scenery', 'nature', 'audio_music', 'background_music', 'nature_&_outdoors', 'travel', 'outdoor', 'travel_&_tourism']...
+2026-03-02 08:21:48.899 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.2)
+2026-03-02 08:21:48.899 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:21:59.767 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 08:21:59.775 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=31 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 08:22:57.958 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:22:57.958 | INFO     | src.pipeline:classify:24 - CLASSIFYING: Junior Vs Senior Frontend  developer  programming javascript html coding css html5 webdevelopment 💻🌐.mp4
+2026-03-02 08:22:57.958 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:22:57.958 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: Junior Vs Senior Frontend  developer  programming javascript html coding css html5 webdevelopment 💻🌐.mp4
+2026-03-02 08:22:57.959 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 18 features extracted: ['visual_demonstration', 'code_visible', "to_demonstrate_an_efficient_coding_shortcut_(emmet)_for_creating_repetitive_html_elements_by_contrasting_a_'junior'_developer's_manual_method_with_a_'senior'_developer's_faster_technique.", 'technology', 'web_development', 'comparison', 'tutorial_explanation', 'programming', 'no_creator_visible', 'code_editor']...
+2026-03-02 08:22:57.968 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.8)
+2026-03-02 08:22:57.968 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:23:10.791 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=out_of_scope, confidence=1.00
+2026-03-02 08:23:10.800 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=32 tag=out_of_scope status=auto_approved
+2026-03-02 08:23:10.800 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:23:10.800 | INFO     | src.pipeline:classify:24 - CLASSIFYING: Junior vs senior python developer 🐍 ｜ #python #coding #programming #shorts  @Codingknowledge-yt.mp4
+2026-03-02 08:23:10.800 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:23:10.800 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: Junior vs senior python developer 🐍 ｜ #python #coding #programming #shorts  @Codingknowledge-yt.mp4
+2026-03-02 08:23:10.800 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 16 features extracted: ['visual_demonstration', 'code_visible', "to_demonstrate_and_compare_a_verbose_('junior')_versus_a_concise_('senior')_way_of_writing_python_code_to_solve_a_simple_problem,_likely_for_educational_or_entertainment_purposes_within_the_programming_community.", 'technology', 'comparison', 'no_creator_visible', 'programming_tutorial', 'programming', 'screen_capture', 'code_editor']...
+2026-03-02 08:23:10.810 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.8)
+2026-03-02 08:23:10.810 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:23:23.250 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=out_of_scope, confidence=1.00
+2026-03-02 08:23:23.258 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=33 tag=out_of_scope status=auto_approved
+2026-03-02 08:23:23.258 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:23:23.258 | INFO     | src.pipeline:classify:24 - CLASSIFYING: 🔐 Simple Sign In Form UI using HTML & CSS #webdevelopment #coding #htmlcss #shorts.mp4
+2026-03-02 08:23:23.258 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:23:23.259 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: 🔐 Simple Sign In Form UI using HTML & CSS #webdevelopment #coding #htmlcss #shorts.mp4
+2026-03-02 08:23:23.259 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 17 features extracted: ['code_visible', 'technology', 'creator_on_screen', 'to_demonstrate_or_teach_how_to_style_a_web-based_sign-in_form_using_css.', 'web_development', 'tutorial_explanation', 'programming', 'language_css', 'demonstration', 'code_editor']...
+2026-03-02 08:23:23.270 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.8)
+2026-03-02 08:23:23.270 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:23:45.980 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_coding_tutorial, confidence=0.90
+2026-03-02 08:23:45.988 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=34 tag=policy_coding_tutorial status=auto_approved
+2026-03-02 08:23:45.988 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:23:45.988 | INFO     | src.pipeline:classify:24 - CLASSIFYING: The best thing you can do with JavaScript #javascript #programming.mp4
+2026-03-02 08:23:45.989 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:23:45.989 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: The best thing you can do with JavaScript #javascript #programming.mp4
+2026-03-02 08:23:45.989 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 19 features extracted: ['creator_on_screen', 'interaction_medium', 'to_educate_or_entertain_viewers_by_demonstrating_a_complex_and_somewhat_esoteric_chain_of_javascript_methods_to_transform_data.', 'mixed', 'verbal_explanation', 'language_javascript', 'audio_speech', 'programming', 'code_editor', 'education']...
+2026-03-02 08:23:45.998 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.8)
+2026-03-02 08:23:45.998 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:23:56.115 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_coding_tutorial, confidence=0.95
+2026-03-02 08:23:56.123 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=35 tag=policy_coding_tutorial status=auto_approved
+2026-03-02 08:23:56.124 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:23:56.124 | INFO     | src.pipeline:classify:24 - CLASSIFYING: Why C++ is 80% More Difficult Than Python ｜ Coding Comparison.mp4
+2026-03-02 08:23:56.124 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:23:56.124 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: Why C++ is 80% More Difficult Than Python ｜ Coding Comparison.mp4
+2026-03-02 08:23:56.124 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 11 features extracted: ['memes', 'technology', 'no_creator_visible', 'programming', 'screen_capture', 'background_music', 'education', 'interaction_none', 'audio_music', 'the_creator_likely_intends_to_make_an_educational_or_humorous_video_explaining_the_common_perception_that_the_c++_programming_language_is_difficult.']...
+2026-03-02 08:23:56.131 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.6)
+2026-03-02 08:23:56.131 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:24:07.278 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=out_of_scope, confidence=1.00
+2026-03-02 08:24:07.287 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=36 tag=out_of_scope status=auto_approved
+2026-03-02 08:24:07.287 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:24:07.287 | INFO     | src.pipeline:classify:24 - CLASSIFYING: nature_shorts.mp4
+2026-03-02 08:24:07.287 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:24:07.288 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: nature_shorts.mp4
+2026-03-02 08:24:07.288 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 15 features extracted: ['nature_appreciation', 'golden_hour_photography', 'aesthetic', 'no_creator_visible', 'travel_&_outdoors', 'to_share_aesthetically_pleasing_and_serene_nature_scenes,_likely_to_evoke_a_sense_of_peace_and_tranquility_in_the_viewer.', 'background_music', 'outdoor', 'audio_music', 'landscape']...
+2026-03-02 08:24:07.295 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.2)
+2026-03-02 08:24:07.295 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:24:16.805 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 08:24:16.813 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=37 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 08:24:16.813 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:24:16.813 | INFO     | src.pipeline:classify:24 - CLASSIFYING: norway_outdoor.mp4
+2026-03-02 08:24:16.813 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:24:16.813 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: norway_outdoor.mp4
+2026-03-02 08:24:16.813 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 13 features extracted: ['nature_&_outdoors', 'no_creator_visible', 'scenery_&_landscapes', 'background_music', 'to_showcase_a_scenic_and_beautiful_natural_landscape,_likely_for_tourism_promotion_or_to_share_aesthetic_content.', 'outdoor', 'drone_footage', 'scenery', 'audio_music', 'travel']...
+2026-03-02 08:24:16.820 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.2)
+2026-03-02 08:24:16.820 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:24:26.536 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 08:24:26.544 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=38 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 08:24:26.544 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:24:26.544 | INFO     | src.pipeline:classify:24 - CLASSIFYING: sunset.mp4
+2026-03-02 08:24:26.544 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:24:26.545 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: sunset.mp4
+2026-03-02 08:24:26.545 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 11 features extracted: ['to_share_a_serene_and_beautiful_natural_scene,_likely_for_aesthetic_appreciation_or_to_create_a_calming_atmosphere_for_the_viewer.', 'no_creator_visible', 'relaxation', 'background_music', 'outdoor', 'scenery', 'audio_music', 'interaction_none', 'travel', 'no_host_on_screen']...
+2026-03-02 08:24:26.552 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.2)
+2026-03-02 08:24:26.552 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:24:37.384 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 08:24:37.392 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=39 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 08:24:37.392 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:24:37.392 | INFO     | src.pipeline:classify:24 - CLASSIFYING: sun_set_shorts.mp4
+2026-03-02 08:24:37.393 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:24:37.393 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: sun_set_shorts.mp4
+2026-03-02 08:24:37.393 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 13 features extracted: ['to_share_a_beautiful_and_serene_natural_scene,_likely_for_aesthetic_appreciation,_relaxation,_or_to_evoke_a_sense_of_peace.', 'nature_&_outdoors', 'no_creator_visible', 'ambiance_&_relaxation', 'relaxation', 'background_music', 'outdoor', 'scenery', 'audio_music', 'interaction_none']...
+2026-03-02 08:24:37.400 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.2)
+2026-03-02 08:24:37.400 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:24:49.578 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 08:24:49.586 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=40 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 08:24:49.586 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:24:49.586 | INFO     | src.pipeline:classify:24 - CLASSIFYING: water_fall.mp4
+2026-03-02 08:24:49.586 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:24:49.587 | INFO     | src.stage1.video_understander:understand_video:27 - Cache hit: water_fall.mp4
+2026-03-02 08:24:49.587 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 14 features extracted: ['nature_&_scenery', 'hiking', 'cinematic_shots', 'no_creator_visible', 'travel_&_outdoors', 'to_showcase_the_natural_beauty_of_a_specific_hiking_trail_or_location_(juniper_trails_in_radium,_bc),_likely_for_a_travel-themed_video.', 'background_music', 'no_host_on_screen', 'outdoor', 'audio_music']...
+2026-03-02 08:24:49.594 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.2)
+2026-03-02 08:24:49.594 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:25:00.017 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 08:25:00.026 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=41 tag=policy_low_interaction_outdoor_video status=auto_approved
+2026-03-02 08:28:18.113 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:28:18.113 | INFO     | src.pipeline:classify:24 - CLASSIFYING: HTML_CSS.mp4
+2026-03-02 08:28:18.113 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:28:18.113 | INFO     | src.stage1.video_understander:understand_video:31 - === Stage 1: Understanding HTML_CSS.mp4 ===
+2026-03-02 08:28:20.241 | INFO     | src.stage1.frame_extractor:extract_frames:32 - Extracted 58 frames from HTML_CSS.mp4
+2026-03-02 08:28:20.929 | INFO     | src.stage1.transcriber:transcribe_audio:27 - Transcribing HTML_CSS.mp4 with ElevenLabs Scribe v2...
+2026-03-02 08:28:23.138 | INFO     | src.stage1.transcriber:transcribe_audio:51 - Transcribed [sh/SH] has_speech=False: [typing]
+2026-03-02 08:28:23.138 | INFO     | src.stage1.gemini_analyzer:translate_to_english:25 - Translating from SH to English...
+2026-03-02 08:28:35.447 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:53 - Generating video descriptor (8 frames)...
+2026-03-02 08:28:54.291 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:115 - Descriptor: scene=screen_capture, host=False, intent=To demonstrate or teach how to create a CSS animation of a flame using HTML and CSS.
+2026-03-02 08:28:54.292 | INFO     | src.stage1.video_understander:understand_video:70 - Stage 1 complete in 36.2s → HTML_CSS_descriptor.json
+2026-03-02 08:28:54.292 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 18 features extracted: ['tutorial', 'no_creator_visible', 'audio_silent', 'css_animation', 'programming', 'screen_capture', 'interaction_none', 'web_development', 'no_host_on_screen', 'code_editor']...
+2026-03-02 08:28:54.301 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_coding_tutorial (coverage=0.8)
+2026-03-02 08:28:54.301 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:29:07.080 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=out_of_scope, confidence=0.95
+2026-03-02 08:29:07.089 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=42 tag=out_of_scope status=auto_approved
+2026-03-02 08:45:42.185 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:45:42.185 | INFO     | src.pipeline:classify:24 - CLASSIFYING: How to release a parent constrain in Maya. Animation Trick 🤩
+2026-03-02 08:45:42.186 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:47:05.462 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:47:05.462 | INFO     | src.pipeline:classify:24 - CLASSIFYING: How to release a parent constrain in Maya.mp4
+2026-03-02 08:47:05.462 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:47:05.462 | INFO     | src.stage1.video_understander:understand_video:31 - === Stage 1: Understanding How to release a parent constrain in Maya.mp4 ===
+2026-03-02 08:47:08.233 | INFO     | src.stage1.frame_extractor:extract_frames:32 - Extracted 180 frames from How to release a parent constrain in Maya.mp4
+2026-03-02 08:47:10.230 | INFO     | src.stage1.transcriber:transcribe_audio:27 - Transcribing How to release a parent constrain in Maya.mp4 with ElevenLabs Scribe v2...
+2026-03-02 08:47:28.936 | INFO     | src.stage1.transcriber:transcribe_audio:51 - Transcribed [eng/ENG] has_speech=True: Hey guys, in my previous short, uh, we took a look at how we can take a sword or any prop really, ri
+2026-03-02 08:47:28.936 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:53 - Generating video descriptor (8 frames)...
+2026-03-02 08:47:50.530 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:115 - Descriptor: scene=screen_capture, host=False, intent=educational
+2026-03-02 08:47:50.530 | INFO     | src.stage1.video_understander:understand_video:70 - Stage 1 complete in 45.1s → How to release a parent constrain in Maya_descriptor.json
+2026-03-02 08:49:03.343 | INFO     | src.pipeline:classify:23 - 
+============================================================
+2026-03-02 08:49:03.343 | INFO     | src.pipeline:classify:24 - CLASSIFYING: swiss.mp4
+2026-03-02 08:49:03.344 | INFO     | src.pipeline:classify:25 - ============================================================
+2026-03-02 08:49:03.344 | INFO     | src.stage1.video_understander:understand_video:31 - === Stage 1: Understanding swiss.mp4 ===
+2026-03-02 08:49:03.647 | INFO     | src.stage1.frame_extractor:extract_frames:32 - Extracted 11 frames from swiss.mp4
+2026-03-02 08:49:03.833 | INFO     | src.stage1.transcriber:transcribe_audio:27 - Transcribing swiss.mp4 with ElevenLabs Scribe v2...
+2026-03-02 08:49:04.976 | INFO     | src.stage1.transcriber:transcribe_audio:51 - Transcribed [por/Portuguese] has_speech=False: [outro jingle]
+2026-03-02 08:49:04.976 | INFO     | src.stage1.gemini_analyzer:translate_to_english:25 - Translating from Portuguese to English...
+2026-03-02 08:49:13.069 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:53 - Generating video descriptor (8 frames)...
+2026-03-02 08:49:30.392 | INFO     | src.stage1.gemini_analyzer:generate_video_descriptor:115 - Descriptor: scene=outdoor, host=False, intent=To showcase the serene and picturesque beauty of a mountainous region, likely the Swiss Alps, evoking feelings of peace and wanderlust.
+2026-03-02 08:49:30.393 | INFO     | src.stage1.video_understander:understand_video:70 - Stage 1 complete in 27.0s → swiss_descriptor.json
+2026-03-02 08:49:30.393 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:100 - Stage 2: 17 features extracted: ['relaxing', 'audio_music', 'aesthetic', 'landscape_videography', 'travel_&_tourism', 'rural_life', 'outdoor', 'nature', 'background_music', 'aspirational']...
+2026-03-02 08:49:30.400 | INFO     | src.stage2.graph_retriever:retrieve_candidate_policies:199 - Stage 2 complete: 2 candidates | top=policy_low_interaction_outdoor_video (coverage=0.2)
+2026-03-02 08:49:30.401 | INFO     | src.stage3.classifier:classify_video:71 - Stage 3: LLM classification...
+2026-03-02 08:49:42.353 | INFO     | src.stage3.classifier:classify_video:100 - Stage 3: tag=policy_low_interaction_outdoor_video, confidence=1.00
+2026-03-02 08:49:42.361 | INFO     | src.feedback.results_store:save_result:108 - Saved result id=43 tag=policy_low_interaction_outdoor_video status=auto_approved

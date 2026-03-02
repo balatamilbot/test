@@ -1,0 +1,74 @@
+{
+  "visual_elements": [
+    "sunset",
+    "sunrise",
+    "nature",
+    "plants",
+    "grass",
+    "flowers",
+    "trees",
+    "fields"
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "outdoor",
+  "environment": "rural landscape",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "none",
+  "content_signals": [
+    "nature appreciation",
+    "serenity",
+    "landscape",
+    "golden hour photography",
+    "aesthetic"
+  ],
+  "behavioral_signals": [],
+  "exclusion_signals": [],
+  "transcript_summary": "The audio consists of a non-verbal jingle or musical piece.",
+  "inferred_intent": "To share aesthetically pleasing and serene nature scenes, likely to evoke a sense of peace and tranquility in the viewer.",
+  "content_category_hints": [
+    "Nature",
+    "Travel & Outdoors",
+    "Lifestyle"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [
+      "Dee Vibe Plus"
+    ],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/outdoor_nature/nature_shorts.mp4",
+    "video_name": "nature_shorts.mp4",
+    "frame_count": 5,
+    "frames_sent_to_llm": 5,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[outro jingle]",
+    "transcript_english": "[another jingle]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "This is a non-dialogue cue, indicating a sound effect. The translation is literal and direct.",
+    "processing_time_sec": 20.3
+  }
+}

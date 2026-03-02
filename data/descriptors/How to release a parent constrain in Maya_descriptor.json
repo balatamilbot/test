@@ -1,0 +1,120 @@
+{
+  "visual_elements": [
+    {
+      "type": "3d_animation_software_interface",
+      "description": "A screen recording of Autodesk Maya showing a 3D character rig holding a sword and poking a sphere. The software's UI, including the timeline, viewport, and channel box, is visible."
+    },
+    {
+      "type": "animated_character",
+      "description": "A stylized, muscular, grey 3D character model."
+    },
+    {
+      "type": "prop",
+      "description": "A 3D model of a sword being animated."
+    }
+  ],
+  "has_host": false,
+  "host_count": 0,
+  "host_activity": null,
+  "scene_type": "screen_capture",
+  "environment": "3d_animation_software",
+  "audio_type": "speech",
+  "music_present": false,
+  "interaction_level": "none",
+  "content_signals": [
+    {
+      "type": "tutorial",
+      "description": "The video is a tutorial explaining an animation technique in Autodesk Maya."
+    },
+    {
+      "type": "3d_animation",
+      "description": "The content focuses on the process of creating 3D character animation."
+    }
+  ],
+  "behavioral_signals": [
+    {
+      "type": "instructional",
+      "description": "The narrator provides step-by-step instructions on how to achieve a specific animation effect."
+    },
+    {
+      "type": "educational",
+      "description": "The content is educational, aiming to teach viewers a skill in 3D animation."
+    }
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The narrator demonstrates a technique in Autodesk Maya for animating a character releasing a sword. The method involves keyframing the 'Blend Parent' attribute of a parent constraint to switch control of the sword from the character's hand back to its own controller, allowing it to remain 'stuck' while the hand moves away.",
+  "inferred_intent": "educational",
+  "content_category_hints": [
+    "3D Animation",
+    "Software Tutorial",
+    "Autodesk Maya",
+    "Character Rigging",
+    "Educational"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [
+      {
+        "text": "Release the Sword after it is STUCK :) Parent Constrain Trick in Maya",
+        "type": "title_card"
+      },
+      {
+        "text": "Oh wow!!! Damnn! Thanks a lot for making us understand in a very easy way! i have a question sir! Please create a video of, how to off the parent of sword from hand, like i poked the sword now it's stuck, so i gave up and moved away from that place, but since we had patented our hand to sword, so sword will also move with our hand right? So how to turn of the sword from following the hand Please tell this sir",
+        "type": "user_comment"
+      },
+      {
+        "text": "Channel Box",
+        "type": "label"
+      }
+    ],
+    "ui_elements": [
+      {
+        "element": "timeline",
+        "description": "The animation timeline at the bottom of the screen showing frames and keyframes."
+      },
+      {
+        "element": "viewport",
+        "description": "The main 3D view showing the character, sword, and sphere."
+      },
+      {
+        "element": "menu_bar",
+        "description": "The main menu bar and tool shelves at the top of the Maya interface."
+      },
+      {
+        "element": "channel_box",
+        "description": "A panel on the side of the screen displaying object attributes like Translate, Rotate, and Blend Parent."
+      }
+    ]
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/test_files/How to release a parent constrain in Maya.mp4",
+    "video_name": "How to release a parent constrain in Maya.mp4",
+    "frame_count": 180,
+    "frames_sent_to_llm": 8,
+    "language_code": "eng",
+    "language_name": "ENG",
+    "transcript_raw": "Hey guys, in my previous short, uh, we took a look at how we can take a sword or any prop really, rig it, and then attach it to a character, and once you do that, you can create fun animations like in this example, he's stabbing a sphere. And, uh, maybe after he stabs the sphere, uh, we also created the illusion that, uh, you know, the sword is stuck and now he can't get it out. So I had a follow-up question saying, \"How would you release the sword from, from the character's grip?\" So the way you can do that is you have to set keys, and once you set keys, you will gain more control over the, uh, parent constraint. So let me show you. If I select this controller here... Let's just create a really simple animation. I'm gonna go to frame, uh, one, press S, and on frame one, uh, initially his hand is gonna be... His arm is gonna be out here, right? I'm gonna go to frame five, and maybe he stabs the sphere, right? And then on, uh, you know, on frame ni-nine, let's say he pulls it back, and then he does it maybe a couple times. All right. So what I need to do next is I need to switch this, uh, hand controller from blend parent zero in this case to one, and the reason I wanna do that is because then this locator will be able to drive, uh, this hand just like we did before where it looks like the, um, you know, the sword is stuck, right? So on fourteen, right next to thirteen, I'm gonna press S, and I'm gonna switch my blend parent from zero to one. Press Enter. Now, once I press Enter, you can see my arm kind of snapped, right, to a new location. All right. And the reason it snapped is because we switched the blend, uh, options from zero to one. So now we need to make sure that we don't have the snapping in our animation. So what I'm gonna do is this: I'm gonna go to frame thirteen, also switch this to one, press Enter. All right. Now I'm gonna press S, go back, and switch it to zero, and press Enter. All right. And now, uh, take a look. We just eliminated that, uh, crazy snapping, right? So now we have, uh, same animation. He's stabbing the sword, he's pulling back, he's stabbing it again, but then between thirteen and fourteen, our, uh, blend parent is gonna switch from, uh, zero to one, and we want it on one because now we can go back to this one, to the locator. Let me press S on frame fourteen, and let's just create a simple animation just like we did before where it feels like, uh, maybe the sword is stuck, right? So let's just, just do something super simple. All right. So let's review the entire animation so far. He's stabbing the sphere, then it gets stuck, and now I want him to release, uh, the sword, right? So to release the sword, all I have to do is just set a key on the controller for, uh, for the sword. So, um, let me show you if you did not follow my, uh, previous videos. Uh, there's g- a, a little controller that's c- uh, controlling the sword, right? All right. So what I'm gonna do is this: I'm gonna select this little controller for the sword, and I'm gonna go to... Uh, once he's done moving, I'm gonna go to frame twenty-nine, press S. I'm gonna go to my channel box and switch the blend parent to one and press Enter, and this is gonna be important. I'm gonna press S again, and this is gonna be important because I want him to continue to, uh, toggle on the sword. I'm gonna go to thirty, press, uh, S, go to blend parent, and switch it from one to zero, and press Enter. All right. And now because I've done that, check this out, I can select the hand controller and easily animate it, uh, where he's just pulling away from the sword, and the sword is just stuck in the sphere. So the trick to all of this is setting keys and controlling the blend parent, uh, options for the, uh, parent constraints.",
+    "transcript_english": "Hey guys, in my previous short, uh, we took a look at how we can take a sword or any prop really, rig it, and then attach it to a character, and once you do that, you can create fun animations like in this example, he's stabbing a sphere. And, uh, maybe after he stabs the sphere, uh, we also created the illusion that, uh, you know, the sword is stuck and now he can't get it out. So I had a follow-up question saying, \"How would you release the sword from, from the character's grip?\" So the way you can do that is you have to set keys, and once you set keys, you will gain more control over the, uh, parent constraint. So let me show you. If I select this controller here... Let's just create a really simple animation. I'm gonna go to frame, uh, one, press S, and on frame one, uh, initially his hand is gonna be... His arm is gonna be out here, right? I'm gonna go to frame five, and maybe he stabs the sphere, right? And then on, uh, you know, on frame ni-nine, let's say he pulls it back, and then he does it maybe a couple times. All right. So what I need to do next is I need to switch this, uh, hand controller from blend parent zero in this case to one, and the reason I wanna do that is because then this locator will be able to drive, uh, this hand just like we did before where it looks like the, um, you know, the sword is stuck, right? So on fourteen, right next to thirteen, I'm gonna press S, and I'm gonna switch my blend parent from zero to one. Press Enter. Now, once I press Enter, you can see my arm kind of snapped, right, to a new location. All right. And the reason it snapped is because we switched the blend, uh, options from zero to one. So now we need to make sure that we don't have the snapping in our animation. So what I'm gonna do is this: I'm gonna go to frame thirteen, also switch this to one, press Enter. All right. Now I'm gonna press S, go back, and switch it to zero, and press Enter. All right. And now, uh, take a look. We just eliminated that, uh, crazy snapping, right? So now we have, uh, same animation. He's stabbing the sword, he's pulling back, he's stabbing it again, but then between thirteen and fourteen, our, uh, blend parent is gonna switch from, uh, zero to one, and we want it on one because now we can go back to this one, to the locator. Let me press S on frame fourteen, and let's just create a simple animation just like we did before where it feels like, uh, maybe the sword is stuck, right? So let's just, just do something super simple. All right. So let's review the entire animation so far. He's stabbing the sphere, then it gets stuck, and now I want him to release, uh, the sword, right? So to release the sword, all I have to do is just set a key on the controller for, uh, for the sword. So, um, let me show you if you did not follow my, uh, previous videos. Uh, there's g- a, a little controller that's c- uh, controlling the sword, right? All right. So what I'm gonna do is this: I'm gonna select this little controller for the sword, and I'm gonna go to... Uh, once he's done moving, I'm gonna go to frame twenty-nine, press S. I'm gonna go to my channel box and switch the blend parent to one and press Enter, and this is gonna be important. I'm gonna press S again, and this is gonna be important because I want him to continue to, uh, toggle on the sword. I'm gonna go to thirty, press, uh, S, go to blend parent, and switch it from one to zero, and press Enter. All right. And now because I've done that, check this out, I can select the hand controller and easily animate it, uh, where he's just pulling away from the sword, and the sword is just stuck in the sphere. So the trick to all of this is setting keys and controlling the blend parent, uh, options for the, uh, parent constraints.",
+    "tone_analysis": {
+      "sentiment": "unknown",
+      "aggression_level": "unknown",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "Already English or empty",
+    "processing_time_sec": 45.1
+  }
+}

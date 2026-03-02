@@ -1,0 +1,81 @@
+{
+  "visual_elements": [
+    "woman",
+    "cityscape",
+    "skyscraper",
+    "famous landmarks",
+    "tour bus",
+    "selfie"
+  ],
+  "has_host": true,
+  "host_count": 1,
+  "host_activity": [
+    "taking selfies",
+    "vlogging",
+    "touring the city"
+  ],
+  "scene_type": "outdoor",
+  "environment": "New York City",
+  "audio_type": "music",
+  "music_present": true,
+  "interaction_level": "low",
+  "content_signals": [
+    "travel",
+    "tourism",
+    "vlogging",
+    "cityscape",
+    "landmarks"
+  ],
+  "behavioral_signals": [
+    "smiling",
+    "taking a selfie",
+    "sightseeing"
+  ],
+  "exclusion_signals": [],
+  "transcript_summary": "The provided transcript indicates a jingle is playing. The video visually documents a tour of New York City, featuring a woman taking selfies and various shots of famous landmarks like the Empire State Building and Chrysler Building, transitioning from day to dusk.",
+  "inferred_intent": "To document and share a personal travel experience of a tour through New York City, highlighting famous sights and landmarks.",
+  "content_category_hints": [
+    "Travel",
+    "Vlogs"
+  ],
+  "safety_signals": {
+    "bullying_detected": false,
+    "offensive_language": false,
+    "aggression_level": "none",
+    "violence_present": false,
+    "adult_content": false,
+    "hate_speech": false,
+    "harassment_detected": false
+  },
+  "technical_features": {
+    "code_visible": false,
+    "programming_language": null,
+    "text_on_screen": [
+      "NIGHT TOUR NY",
+      "AMC",
+      "MetLife"
+    ],
+    "ui_elements": []
+  },
+  "confidence_in_analysis": 0.9,
+  "_meta": {
+    "video_path": "/home/balabot/Videos/data_shorts_video/sleep/sleep_NYC - Night Tour #youtubeshorts #shorts #nyc #vlog #new #newyork #viral #tour #night #views.mp4",
+    "video_name": "sleep_NYC - Night Tour #youtubeshorts #shorts #nyc #vlog #new #newyork #viral #tour #night #views.mp4",
+    "frame_count": 50,
+    "frames_sent_to_llm": 8,
+    "language_code": "por",
+    "language_name": "Portuguese",
+    "transcript_raw": "[outro jingle]",
+    "transcript_english": "[another jingle]",
+    "tone_analysis": {
+      "sentiment": "neutral",
+      "aggression_level": "none",
+      "bullying_detected": false,
+      "offensive_language": false,
+      "humor_present": false,
+      "notable_behaviors": []
+    },
+    "translation_notes": "The original text '[outro jingle]' is a neutral, descriptive audio cue. 'Outro' translates to 'another'. The brackets indicate a non-dialogue sound effect, a common convention in transcripts. There is no specific emotional tone (aggression, humor, etc.) present in this phrase; it is purely informational.",
+    "processing_time_sec": 34.5
+  }
+}
